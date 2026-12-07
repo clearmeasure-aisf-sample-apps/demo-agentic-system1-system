@@ -1,19 +1,6 @@
 {
   "weeks": [
     {
-      "periodLabel": "W37 2026-09-07",
-      "weekStart": "2026-09-07",
-      "itemsDelivered": 0,
-      "throughput": 0,
-      "rework": 0,
-      "netThroughput": 0,
-      "itemsStarted": 0,
-      "workInProcess": 0,
-      "itemsStopped": 0,
-      "meanTimeToDeliveryHours": null,
-      "closedNotDelivered": null
-    },
-    {
       "periodLabel": "W38 2026-09-14",
       "weekStart": "2026-09-14",
       "itemsDelivered": 0,
@@ -164,7 +151,20 @@
       "rework": 0,
       "netThroughput": 0,
       "itemsStarted": 0,
-      "workInProcess": 5,
+      "workInProcess": 4,
+      "itemsStopped": 0,
+      "meanTimeToDeliveryHours": null,
+      "closedNotDelivered": null
+    },
+    {
+      "periodLabel": "W50 2026-12-07",
+      "weekStart": "2026-12-07",
+      "itemsDelivered": 0,
+      "throughput": 0,
+      "rework": 0,
+      "netThroughput": 0,
+      "itemsStarted": 0,
+      "workInProcess": 4,
       "itemsStopped": 0,
       "meanTimeToDeliveryHours": null,
       "closedNotDelivered": null

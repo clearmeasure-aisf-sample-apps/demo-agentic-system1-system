@@ -1,10 +1,9 @@
-# Delivery scorecard: demo-agentic-system1-system, 2026-W49
+# Delivery scorecard: demo-agentic-system1-system, 2026-W50
 
-Generated 2026-11-30T06:41:00Z by the weekly scorecard workflow with cmis 1.0.3713-delivery.3+5319666f4561c2be5a9a521c2d470ea910fd24a4. Harvest window: 2026-09-07 to now.
+Generated 2026-12-07T06:40:29Z by the weekly scorecard workflow with cmis 1.0.3713-delivery.3+5319666f4561c2be5a9a521c2d470ea910fd24a4. Harvest window: 2026-09-14 to now.
 
 | Week | Delivered | Throughput | Rework | Net throughput | Started | WIP | Mean time to delivery (h) |
 |---|---|---|---|---|---|---|---|
-| W37 2026-09-07 | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | W38 2026-09-14 | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | W39 2026-09-21 | 0 | 0 | 0 | 0 | 0 | 0 | - |
 | W40 2026-09-28 | 0 | 0 | 0 | 0 | 0 | 0 | - |
@@ -16,7 +15,8 @@ Generated 2026-11-30T06:41:00Z by the weekly scorecard workflow with cmis 1.0.37
 | W46 2026-11-09 | 0 | 0 | 0 | 0 | 0 | 5 | - |
 | W47 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 5 | - |
 | W48 2026-11-23 | 0 | 0 | 0 | 0 | 0 | 5 | - |
-| W49 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 5 | - |
+| W49 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 4 | - |
+| W50 2026-12-07 | 0 | 0 | 0 | 0 | 0 | 4 | - |
 
 Repositories:
 - demo-agentic-system1-system: 121 work items, delivered stage Merged
