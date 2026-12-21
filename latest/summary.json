@@ -1,8 +1,8 @@
 {
   "system": "demo-agentic-system1-system",
-  "isoWeek": "2026-W51",
-  "generatedUtc": "2026-12-14T06:47:02Z",
-  "harvestSince": "2026-09-21",
+  "isoWeek": "2026-W52",
+  "generatedUtc": "2026-12-21T06:35:53Z",
+  "harvestSince": "2026-09-28",
   "scorecardVersion": "1.0.3713-delivery.3+5319666f4561c2be5a9a521c2d470ea910fd24a4",
   "repositories": [
     {
@@ -43,8 +43,8 @@
     }
   ],
   "latestWeek": {
-    "periodLabel": "W51 2026-12-14",
-    "weekStart": "2026-12-14",
+    "periodLabel": "W52 2026-12-21",
+    "weekStart": "2026-12-21",
     "itemsDelivered": 0,
     "throughput": 0,
     "rework": 0,
@@ -56,19 +56,6 @@
     "closedNotDelivered": null
   },
   "weeks": [
-    {
-      "periodLabel": "W39 2026-09-21",
-      "weekStart": "2026-09-21",
-      "itemsDelivered": 0,
-      "throughput": 0,
-      "rework": 0,
-      "netThroughput": 0,
-      "itemsStarted": 0,
-      "workInProcess": 0,
-      "itemsStopped": 0,
-      "meanTimeToDeliveryHours": null,
-      "closedNotDelivered": null
-    },
     {
       "periodLabel": "W40 2026-09-28",
       "weekStart": "2026-09-28",
@@ -215,6 +202,19 @@
     {
       "periodLabel": "W51 2026-12-14",
       "weekStart": "2026-12-14",
+      "itemsDelivered": 0,
+      "throughput": 0,
+      "rework": 0,
+      "netThroughput": 0,
+      "itemsStarted": 0,
+      "workInProcess": 5,
+      "itemsStopped": 0,
+      "meanTimeToDeliveryHours": null,
+      "closedNotDelivered": null
+    },
+    {
+      "periodLabel": "W52 2026-12-21",
+      "weekStart": "2026-12-21",
       "itemsDelivered": 0,
       "throughput": 0,
       "rework": 0,
