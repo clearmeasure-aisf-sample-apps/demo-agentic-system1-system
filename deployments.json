@@ -1,0 +1,118 @@
+{
+  "generated": "2026-12-26T23:49:28Z",
+  "system": "agentic1",
+  "octopus": "https://clearmeasure.octopus.app/app#/Spaces-415",
+  "deployments": [],
+  "recent": [
+    {
+      "project": "agentic1-ui",
+      "release": "2.4.40",
+      "environment": "tdd",
+      "result": "failed",
+      "finished": "2026-12-26T23:14:30Z",
+      "startedBy": "agentic1-github",
+      "url": "https://clearmeasure.octopus.app/app#/Spaces-415/tasks/ServerTasks-12606558"
+    },
+    {
+      "project": "agentic1-fworker",
+      "release": "1.0.7",
+      "environment": "prod",
+      "result": "succeeded",
+      "finished": "2026-12-26T22:52:14Z",
+      "startedBy": "agentic1-github",
+      "url": "https://clearmeasure.octopus.app/app#/Spaces-415/tasks/ServerTasks-12606460"
+    },
+    {
+      "project": "agentic1-fworker",
+      "release": "1.0.7",
+      "environment": "uat",
+      "result": "succeeded",
+      "finished": "2026-12-26T22:48:24Z",
+      "startedBy": "agentic1-github",
+      "url": "https://clearmeasure.octopus.app/app#/Spaces-415/tasks/ServerTasks-12606442"
+    },
+    {
+      "project": "agentic1-fworker",
+      "release": "1.0.7",
+      "environment": "tdd",
+      "result": "succeeded",
+      "finished": "2026-12-26T22:44:32Z",
+      "startedBy": "agentic1-github",
+      "url": "https://clearmeasure.octopus.app/app#/Spaces-415/tasks/ServerTasks-12606428"
+    },
+    {
+      "project": "agentic1-dashboard",
+      "release": "1.0.9",
+      "environment": "prod",
+      "result": "succeeded",
+      "finished": "2026-12-26T22:30:12Z",
+      "startedBy": "agentic1-github",
+      "url": "https://clearmeasure.octopus.app/app#/Spaces-415/tasks/ServerTasks-12606294"
+    },
+    {
+      "project": "agentic1-dashboard",
+      "release": "1.0.9",
+      "environment": "uat",
+      "result": "succeeded",
+      "finished": "2026-12-26T22:13:48Z",
+      "startedBy": "agentic1-github",
+      "url": "https://clearmeasure.octopus.app/app#/Spaces-415/tasks/ServerTasks-12606215"
+    },
+    {
+      "project": "agentic1-system",
+      "release": "1.0.30",
+      "environment": "tdd",
+      "result": "failed",
+      "finished": "2026-12-26T22:08:09Z",
+      "startedBy": "agentic1-github",
+      "url": "https://clearmeasure.octopus.app/app#/Spaces-415/tasks/ServerTasks-12606137"
+    },
+    {
+      "project": "agentic1-dashboard",
+      "release": "1.0.9",
+      "environment": "tdd",
+      "result": "succeeded",
+      "finished": "2026-12-26T21:57:26Z",
+      "startedBy": "agentic1-github",
+      "url": "https://clearmeasure.octopus.app/app#/Spaces-415/tasks/ServerTasks-12606129"
+    },
+    {
+      "project": "agentic1-system",
+      "release": "1.0.29",
+      "environment": "prod",
+      "result": "succeeded",
+      "finished": "2026-10-20T20:56:49Z",
+      "startedBy": "agentic1-github",
+      "url": "https://clearmeasure.octopus.app/app#/Spaces-415/tasks/ServerTasks-12080286"
+    },
+    {
+      "project": "agentic1-system",
+      "release": "1.0.29",
+      "environment": "uat",
+      "result": "succeeded",
+      "finished": "2026-10-20T20:48:10Z",
+      "startedBy": "agentic1-github",
+      "url": "https://clearmeasure.octopus.app/app#/Spaces-415/tasks/ServerTasks-12080246"
+    },
+    {
+      "project": "agentic1-ui",
+      "release": "2.4.26",
+      "environment": "prod",
+      "result": "succeeded",
+      "finished": "2026-10-18T23:41:58Z",
+      "startedBy": "agentic1-github",
+      "url": "https://clearmeasure.octopus.app/app#/Spaces-415/tasks/ServerTasks-12067480"
+    },
+    {
+      "project": "agentic1-ui",
+      "release": "2.4.26",
+      "environment": "uat",
+      "result": "succeeded",
+      "finished": "2026-10-18T23:31:46Z",
+      "startedBy": "agentic1-github",
+      "url": "https://clearmeasure.octopus.app/app#/Spaces-415/tasks/ServerTasks-12067432"
+    }
+  ],
+  "freezes": [],
+  "missing": []
+}
