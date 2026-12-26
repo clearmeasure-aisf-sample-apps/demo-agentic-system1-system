@@ -56,3 +56,7 @@ In Octopus, two kinds of project run against these environments:
 | Check what the system adds itself | Add a script `infra/own/test-<name>.ps1` that takes `-Environment <name>` and exits 0 when that environment is as it should be. Job `own` of workflow `capabilities` runs each such script in every environment, nightly and after every system build, as `id-<slug>-plan` (a reader), ten minutes at most a run; no run starts once 45 minutes have passed since `scripts/test-own.ps1` started, so the last one ends within the job's hour, and a run not started fails. A failure keeps the issue labelled `capability` open. `infra/own/` is this repository's own: no template sync changes it. By hand, from the repository's root: `pwsh -NoProfile -File scripts/test-own.ps1` (every script in every environment) or `pwsh -NoProfile -File infra/own/test-<name>.ps1 -Environment <env>` (one), as whoever `az` is signed in as |
 
 Local check before a pull request: `pwsh -NoProfile -File scripts/test-system.ps1`.
+
+## Commit authorship
+
+Copyright law requires a human author, so commit authorship records the person who made the commit. Install the hooks with `pre-commit install`.
