@@ -1,0 +1,54 @@
+{
+  "generated": "2026-12-26T06:42:43Z",
+  "currency": "USD",
+  "asOf": "2026-12-25",
+  "system": {
+    "yesterday": 1.72,
+    "last7Days": 12.14,
+    "monthToDate": 37.82
+  },
+  "environments": [
+    {
+      "name": "tdd",
+      "yesterday": 0.0,
+      "last7Days": 0.06,
+      "monthToDate": 0.17,
+      "topServices": [
+        {
+          "name": "SQL Database",
+          "monthToDate": 0.17
+        }
+      ]
+    },
+    {
+      "name": "uat",
+      "yesterday": 0.0,
+      "last7Days": 0.0,
+      "monthToDate": 0.0,
+      "topServices": []
+    },
+    {
+      "name": "prod",
+      "yesterday": 0.0,
+      "last7Days": 0.0,
+      "monthToDate": 0.0,
+      "topServices": []
+    },
+    {
+      "name": "shared",
+      "yesterday": 1.72,
+      "last7Days": 12.08,
+      "monthToDate": 37.65,
+      "topServices": [
+        {
+          "name": "Azure Container Apps",
+          "monthToDate": 33.48
+        },
+        {
+          "name": "Container Registry",
+          "monthToDate": 4.17
+        }
+      ]
+    }
+  ]
+}
