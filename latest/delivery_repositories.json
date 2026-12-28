@@ -3,7 +3,7 @@
     {
       "id": "system",
       "repository": "demo-agentic-system1-system",
-      "workItems": 122,
+      "workItems": 135,
       "issues": null,
       "pullRequests": null,
       "deployments": null,
@@ -12,7 +12,7 @@
     {
       "id": "ui",
       "repository": "demo-agentic-system1-workorders",
-      "workItems": 11,
+      "workItems": 13,
       "issues": null,
       "pullRequests": null,
       "deployments": null,
@@ -21,7 +21,7 @@
     {
       "id": "fworker",
       "repository": "demo-agentic-system1-fworker",
-      "workItems": 1,
+      "workItems": 2,
       "issues": null,
       "pullRequests": null,
       "deployments": null,
@@ -30,7 +30,7 @@
     {
       "id": "dashboard",
       "repository": "demo-agentic-system1-dashboard",
-      "workItems": 2,
+      "workItems": 3,
       "issues": null,
       "pullRequests": null,
       "deployments": null,
