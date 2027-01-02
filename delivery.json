@@ -1,0 +1,366 @@
+{
+  "generated": "2027-01-02T13:39:54Z",
+  "environments": [
+    {
+      "name": "tdd",
+      "deployables": [
+        {
+          "name": "ui",
+          "version": "2.4.26",
+          "deployedAt": "2026-10-19T00:28:15Z",
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": "a6d1ec8bf5a718e7dbdc007197ea461e8a6bb951",
+          "commitAt": "2026-10-18T22:31:25Z",
+          "leadTimeHours": 1.9,
+          "behindFirst": {
+            "versions": 0,
+            "days": 0
+          },
+          "deploymentsLast7Days": 1,
+          "failedLast7Days": 1,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-415/projects/agentic1-ui/deployments/releases/2.4.26"
+        },
+        {
+          "name": "fworker",
+          "version": "1.0.7",
+          "deployedAt": "2026-12-26T22:44:32Z",
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": "95f479ac3056c02948f077df89cf3f618ce6cf8a",
+          "commitAt": "2026-12-26T22:38:20Z",
+          "leadTimeHours": 0.1,
+          "behindFirst": {
+            "versions": 0,
+            "days": 0
+          },
+          "deploymentsLast7Days": 1,
+          "failedLast7Days": 0,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-415/projects/agentic1-fworker/deployments/releases/1.0.7"
+        },
+        {
+          "name": "dashboard",
+          "version": "1.0.9",
+          "deployedAt": "2026-12-26T21:57:26Z",
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": "e7e3480b67008b43e39b4a7b87aa200b1842b4f9",
+          "commitAt": "2026-12-26T21:38:31Z",
+          "leadTimeHours": 0.3,
+          "behindFirst": {
+            "versions": 0,
+            "days": 0
+          },
+          "deploymentsLast7Days": 1,
+          "failedLast7Days": 0,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-415/projects/agentic1-dashboard/deployments/releases/1.0.9"
+        },
+        {
+          "name": "system",
+          "version": "1.0.29",
+          "deployedAt": "2026-10-20T20:39:00Z",
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": "3f33376ed55a7739e521dc10596ece354c48d001",
+          "commitAt": "2026-10-20T20:29:00Z",
+          "leadTimeHours": 0.2,
+          "behindFirst": {
+            "versions": 0,
+            "days": 0
+          },
+          "deploymentsLast7Days": 1,
+          "failedLast7Days": 1,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-415/projects/agentic1-system/deployments/releases/1.0.29"
+        }
+      ],
+      "health": {
+        "last24Hours": {
+          "reports": 24,
+          "healthy": 24
+        },
+        "last7Days": {
+          "reports": 101,
+          "healthy": 28
+        },
+        "lastFailure": "2026-12-31T23:56:59Z",
+        "containerApps": [
+          {
+            "name": "ui",
+            "last": {
+              "result": "healthy",
+              "at": "2027-01-02T12:56:37Z"
+            },
+            "last24Hours": {
+              "reports": 24,
+              "healthy": 24
+            },
+            "last7Days": {
+              "reports": 101,
+              "healthy": 28
+            }
+          },
+          {
+            "name": "fworker",
+            "last": {
+              "result": "healthy",
+              "at": "2027-01-02T12:56:37Z"
+            },
+            "last24Hours": {
+              "reports": 24,
+              "healthy": 24
+            },
+            "last7Days": {
+              "reports": 101,
+              "healthy": 101
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "uat",
+      "deployables": [
+        {
+          "name": "ui",
+          "version": "2.4.26",
+          "deployedAt": "2026-10-18T23:31:46Z",
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": "a6d1ec8bf5a718e7dbdc007197ea461e8a6bb951",
+          "commitAt": "2026-10-18T22:31:25Z",
+          "leadTimeHours": 1.0,
+          "behindFirst": {
+            "versions": 0,
+            "days": 0
+          },
+          "deploymentsLast7Days": 0,
+          "failedLast7Days": 0,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-415/projects/agentic1-ui/deployments/releases/2.4.26"
+        },
+        {
+          "name": "fworker",
+          "version": "1.0.7",
+          "deployedAt": "2026-12-26T22:48:24Z",
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": "95f479ac3056c02948f077df89cf3f618ce6cf8a",
+          "commitAt": "2026-12-26T22:38:20Z",
+          "leadTimeHours": 0.2,
+          "behindFirst": {
+            "versions": 0,
+            "days": 0
+          },
+          "deploymentsLast7Days": 1,
+          "failedLast7Days": 0,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-415/projects/agentic1-fworker/deployments/releases/1.0.7"
+        },
+        {
+          "name": "dashboard",
+          "version": "1.0.9",
+          "deployedAt": "2026-12-26T22:13:48Z",
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": "e7e3480b67008b43e39b4a7b87aa200b1842b4f9",
+          "commitAt": "2026-12-26T21:38:31Z",
+          "leadTimeHours": 0.6,
+          "behindFirst": {
+            "versions": 0,
+            "days": 0
+          },
+          "deploymentsLast7Days": 1,
+          "failedLast7Days": 0,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-415/projects/agentic1-dashboard/deployments/releases/1.0.9"
+        },
+        {
+          "name": "system",
+          "version": "1.0.29",
+          "deployedAt": "2026-10-20T20:48:10Z",
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": "3f33376ed55a7739e521dc10596ece354c48d001",
+          "commitAt": "2026-10-20T20:29:00Z",
+          "leadTimeHours": 0.3,
+          "behindFirst": {
+            "versions": 0,
+            "days": 0
+          },
+          "deploymentsLast7Days": 0,
+          "failedLast7Days": 0,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-415/projects/agentic1-system/deployments/releases/1.0.29"
+        }
+      ],
+      "health": {
+        "last24Hours": {
+          "reports": 24,
+          "healthy": 24
+        },
+        "last7Days": {
+          "reports": 101,
+          "healthy": 28
+        },
+        "lastFailure": "2026-12-31T23:57:00Z",
+        "containerApps": [
+          {
+            "name": "ui",
+            "last": {
+              "result": "healthy",
+              "at": "2027-01-02T12:56:37Z"
+            },
+            "last24Hours": {
+              "reports": 24,
+              "healthy": 24
+            },
+            "last7Days": {
+              "reports": 101,
+              "healthy": 28
+            }
+          },
+          {
+            "name": "fworker",
+            "last": {
+              "result": "healthy",
+              "at": "2027-01-02T12:56:37Z"
+            },
+            "last24Hours": {
+              "reports": 24,
+              "healthy": 24
+            },
+            "last7Days": {
+              "reports": 101,
+              "healthy": 101
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "prod",
+      "deployables": [
+        {
+          "name": "ui",
+          "version": "2.4.26",
+          "deployedAt": "2026-10-18T23:41:58Z",
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": "a6d1ec8bf5a718e7dbdc007197ea461e8a6bb951",
+          "commitAt": "2026-10-18T22:31:25Z",
+          "leadTimeHours": 1.2,
+          "behindFirst": {
+            "versions": 0,
+            "days": 0
+          },
+          "deploymentsLast7Days": 0,
+          "failedLast7Days": 0,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-415/projects/agentic1-ui/deployments/releases/2.4.26"
+        },
+        {
+          "name": "fworker",
+          "version": "1.0.7",
+          "deployedAt": "2026-12-26T22:52:14Z",
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": "95f479ac3056c02948f077df89cf3f618ce6cf8a",
+          "commitAt": "2026-12-26T22:38:20Z",
+          "leadTimeHours": 0.2,
+          "behindFirst": {
+            "versions": 0,
+            "days": 0
+          },
+          "deploymentsLast7Days": 1,
+          "failedLast7Days": 0,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-415/projects/agentic1-fworker/deployments/releases/1.0.7"
+        },
+        {
+          "name": "dashboard",
+          "version": "1.0.9",
+          "deployedAt": "2026-12-26T22:30:12Z",
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": "e7e3480b67008b43e39b4a7b87aa200b1842b4f9",
+          "commitAt": "2026-12-26T21:38:31Z",
+          "leadTimeHours": 0.9,
+          "behindFirst": {
+            "versions": 0,
+            "days": 0
+          },
+          "deploymentsLast7Days": 1,
+          "failedLast7Days": 0,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-415/projects/agentic1-dashboard/deployments/releases/1.0.9"
+        },
+        {
+          "name": "system",
+          "version": "1.0.29",
+          "deployedAt": "2026-10-20T20:56:49Z",
+          "signedOffBy": null,
+          "reason": null,
+          "lastPersonSignOff": null,
+          "commit": "3f33376ed55a7739e521dc10596ece354c48d001",
+          "commitAt": "2026-10-20T20:29:00Z",
+          "leadTimeHours": 0.5,
+          "behindFirst": {
+            "versions": 0,
+            "days": 0
+          },
+          "deploymentsLast7Days": 0,
+          "failedLast7Days": 0,
+          "releaseUrl": "https://clearmeasure.octopus.app/app#/Spaces-415/projects/agentic1-system/deployments/releases/1.0.29"
+        }
+      ],
+      "health": {
+        "last24Hours": {
+          "reports": 24,
+          "healthy": 24
+        },
+        "last7Days": {
+          "reports": 101,
+          "healthy": 28
+        },
+        "lastFailure": "2026-12-31T23:56:59Z",
+        "containerApps": [
+          {
+            "name": "ui",
+            "last": {
+              "result": "healthy",
+              "at": "2027-01-02T12:56:38Z"
+            },
+            "last24Hours": {
+              "reports": 24,
+              "healthy": 24
+            },
+            "last7Days": {
+              "reports": 101,
+              "healthy": 28
+            }
+          },
+          {
+            "name": "fworker",
+            "last": {
+              "result": "healthy",
+              "at": "2027-01-02T12:56:38Z"
+            },
+            "last24Hours": {
+              "reports": 24,
+              "healthy": 24
+            },
+            "last7Days": {
+              "reports": 101,
+              "healthy": 101
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "failover": null
+}

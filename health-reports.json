@@ -1,0 +1,3344 @@
+{
+  "generated": "2027-01-02T13:39:54Z",
+  "reports": {
+    "ServerTasks-12603866": {
+      "at": "2026-12-26T13:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12603867": {
+      "at": "2026-12-26T13:57:04Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12603868": {
+      "at": "2026-12-26T13:57:05Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12604135": {
+      "at": "2026-12-26T14:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12604136": {
+      "at": "2026-12-26T14:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12604137": {
+      "at": "2026-12-26T14:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12604410": {
+      "at": "2026-12-26T15:57:06Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12604411": {
+      "at": "2026-12-26T15:57:07Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12604412": {
+      "at": "2026-12-26T15:56:51Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12604720": {
+      "at": "2026-12-26T16:56:45Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12604721": {
+      "at": "2026-12-26T16:57:00Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12604722": {
+      "at": "2026-12-26T16:56:45Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12604994": {
+      "at": "2026-12-26T17:56:39Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12604995": {
+      "at": "2026-12-26T17:56:37Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12604996": {
+      "at": "2026-12-26T17:56:40Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12605278": {
+      "at": "2026-12-26T18:57:01Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12605279": {
+      "at": "2026-12-26T18:57:01Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12605280": {
+      "at": "2026-12-26T18:57:02Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12605573": {
+      "at": "2026-12-26T19:56:59Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12605574": {
+      "at": "2026-12-26T19:56:58Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12605575": {
+      "at": "2026-12-26T19:56:59Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12605911": {
+      "at": "2026-12-26T20:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12605912": {
+      "at": "2026-12-26T20:56:57Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12605913": {
+      "at": "2026-12-26T20:56:55Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12606204": {
+      "at": "2026-12-26T21:56:40Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12606205": {
+      "at": "2026-12-26T22:09:29Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12606206": {
+      "at": "2026-12-26T21:56:53Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12606496": {
+      "at": "2026-12-26T22:56:42Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12606497": {
+      "at": "2026-12-26T22:56:55Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12606498": {
+      "at": "2026-12-26T22:57:10Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12606780": {
+      "at": "2026-12-26T23:56:39Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12606781": {
+      "at": "2026-12-26T23:56:39Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12606782": {
+      "at": "2026-12-26T23:56:39Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12607098": {
+      "at": "2026-12-27T00:56:52Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12607099": {
+      "at": "2026-12-27T00:56:38Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12607100": {
+      "at": "2026-12-27T00:56:37Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12607401": {
+      "at": "2026-12-27T01:56:55Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12607402": {
+      "at": "2026-12-27T01:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12607403": {
+      "at": "2026-12-27T01:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12607687": {
+      "at": "2026-12-27T02:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12607688": {
+      "at": "2026-12-27T02:56:45Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12607689": {
+      "at": "2026-12-27T02:56:59Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12607983": {
+      "at": "2026-12-27T03:57:12Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12607984": {
+      "at": "2026-12-27T03:56:40Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12607985": {
+      "at": "2026-12-27T03:56:41Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12608308": {
+      "at": "2026-12-27T04:57:01Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12608309": {
+      "at": "2026-12-27T04:57:01Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12608310": {
+      "at": "2026-12-27T04:57:00Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12608589": {
+      "at": "2026-12-27T05:56:45Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12608590": {
+      "at": "2026-12-27T05:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12608591": {
+      "at": "2026-12-27T05:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12608877": {
+      "at": "2026-12-27T06:56:59Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12608878": {
+      "at": "2026-12-27T06:57:14Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12608879": {
+      "at": "2026-12-27T06:57:00Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12609161": {
+      "at": "2026-12-27T07:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12609162": {
+      "at": "2026-12-27T07:56:55Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12609163": {
+      "at": "2026-12-27T07:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12609479": {
+      "at": "2026-12-27T08:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12609480": {
+      "at": "2026-12-27T08:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12609481": {
+      "at": "2026-12-27T08:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12609769": {
+      "at": "2026-12-27T09:56:45Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12609770": {
+      "at": "2026-12-27T09:56:44Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12609771": {
+      "at": "2026-12-27T09:56:44Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12610047": {
+      "at": "2026-12-27T10:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12610048": {
+      "at": "2026-12-27T10:57:02Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12610049": {
+      "at": "2026-12-27T10:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12610324": {
+      "at": "2026-12-27T11:56:55Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12610325": {
+      "at": "2026-12-27T11:56:55Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12610326": {
+      "at": "2026-12-27T11:56:55Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12610628": {
+      "at": "2026-12-27T12:56:50Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12610629": {
+      "at": "2026-12-27T12:56:51Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12610630": {
+      "at": "2026-12-27T12:56:51Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12610909": {
+      "at": "2026-12-27T13:56:37Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12610910": {
+      "at": "2026-12-27T13:56:37Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12610911": {
+      "at": "2026-12-27T13:56:36Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12611189": {
+      "at": "2026-12-27T14:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12611190": {
+      "at": "2026-12-27T14:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12611191": {
+      "at": "2026-12-27T14:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12611476": {
+      "at": "2026-12-27T15:56:58Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12611477": {
+      "at": "2026-12-27T15:56:30Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12611478": {
+      "at": "2026-12-27T15:56:43Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12611790": {
+      "at": "2026-12-27T16:57:13Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12611791": {
+      "at": "2026-12-27T16:57:00Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12611792": {
+      "at": "2026-12-27T16:57:00Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12612065": {
+      "at": "2026-12-27T17:56:48Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12612066": {
+      "at": "2026-12-27T17:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12612067": {
+      "at": "2026-12-27T17:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12612356": {
+      "at": "2026-12-27T18:56:35Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12612357": {
+      "at": "2026-12-27T18:56:35Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12612358": {
+      "at": "2026-12-27T18:56:37Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12612659": {
+      "at": "2026-12-27T19:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12612660": {
+      "at": "2026-12-27T19:56:53Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12612661": {
+      "at": "2026-12-27T19:57:08Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12612995": {
+      "at": "2026-12-27T20:56:41Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12612996": {
+      "at": "2026-12-27T20:56:40Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12612997": {
+      "at": "2026-12-27T20:56:41Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12613280": {
+      "at": "2026-12-27T21:56:59Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12613281": {
+      "at": "2026-12-27T21:56:57Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12613282": {
+      "at": "2026-12-27T21:57:12Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12613556": {
+      "at": "2026-12-27T22:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12613557": {
+      "at": "2026-12-27T22:56:50Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12613558": {
+      "at": "2026-12-27T22:56:48Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12613837": {
+      "at": "2026-12-27T23:57:07Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12613838": {
+      "at": "2026-12-27T23:57:06Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12613839": {
+      "at": "2026-12-27T23:57:06Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12614149": {
+      "at": "2026-12-28T00:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12614150": {
+      "at": "2026-12-28T00:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12614151": {
+      "at": "2026-12-28T00:56:55Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12614430": {
+      "at": "2026-12-28T01:57:04Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12614431": {
+      "at": "2026-12-28T01:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12614432": {
+      "at": "2026-12-28T01:56:48Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12614705": {
+      "at": "2026-12-28T02:56:58Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12614706": {
+      "at": "2026-12-28T02:57:11Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12614707": {
+      "at": "2026-12-28T02:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12614984": {
+      "at": "2026-12-28T03:57:06Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12614985": {
+      "at": "2026-12-28T03:56:53Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12614986": {
+      "at": "2026-12-28T03:57:07Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12615284": {
+      "at": "2026-12-28T04:56:43Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12615285": {
+      "at": "2026-12-28T04:56:40Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12615286": {
+      "at": "2026-12-28T04:56:41Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12615567": {
+      "at": "2026-12-28T05:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12615568": {
+      "at": "2026-12-28T05:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12615569": {
+      "at": "2026-12-28T05:57:04Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12615845": {
+      "at": "2026-12-28T06:56:42Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12615846": {
+      "at": "2026-12-28T06:56:55Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12615847": {
+      "at": "2026-12-28T06:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12616134": {
+      "at": "2026-12-28T07:56:41Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12616135": {
+      "at": "2026-12-28T07:56:41Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12616136": {
+      "at": "2026-12-28T07:56:41Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12616441": {
+      "at": "2026-12-28T08:56:58Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12616442": {
+      "at": "2026-12-28T08:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12616443": {
+      "at": "2026-12-28T08:56:57Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12616718": {
+      "at": "2026-12-28T09:56:43Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12616719": {
+      "at": "2026-12-28T09:56:43Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12616720": {
+      "at": "2026-12-28T09:56:57Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12616996": {
+      "at": "2026-12-28T10:57:16Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12616997": {
+      "at": "2026-12-28T10:57:01Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12616998": {
+      "at": "2026-12-28T10:57:01Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12617266": {
+      "at": "2026-12-28T11:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12617267": {
+      "at": "2026-12-28T11:56:48Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12617268": {
+      "at": "2026-12-28T11:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12617575": {
+      "at": "2026-12-28T12:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12617576": {
+      "at": "2026-12-28T12:57:17Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12617577": {
+      "at": "2026-12-28T12:57:02Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12617849": {
+      "at": "2026-12-28T13:56:49Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12617850": {
+      "at": "2026-12-28T13:56:49Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12617851": {
+      "at": "2026-12-28T13:56:50Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12618117": {
+      "at": "2026-12-28T14:56:49Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12618118": {
+      "at": "2026-12-28T14:56:35Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12618119": {
+      "at": "2026-12-28T14:56:37Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12618403": {
+      "at": "2026-12-28T15:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12618404": {
+      "at": "2026-12-28T15:56:53Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12618405": {
+      "at": "2026-12-28T15:56:53Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12618709": {
+      "at": "2026-12-28T16:56:36Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12618710": {
+      "at": "2026-12-28T16:56:37Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12618711": {
+      "at": "2026-12-28T16:56:36Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12618984": {
+      "at": "2026-12-28T17:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12618985": {
+      "at": "2026-12-28T17:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12618986": {
+      "at": "2026-12-28T17:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12619260": {
+      "at": "2026-12-28T18:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12619261": {
+      "at": "2026-12-28T18:57:00Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12619262": {
+      "at": "2026-12-28T18:57:00Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12619535": {
+      "at": "2026-12-28T19:56:45Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12619536": {
+      "at": "2026-12-28T19:56:45Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12619537": {
+      "at": "2026-12-28T19:56:44Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12619871": {
+      "at": "2026-12-28T20:57:15Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12619872": {
+      "at": "2026-12-28T20:57:00Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12619873": {
+      "at": "2026-12-28T20:57:16Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12620153": {
+      "at": "2026-12-28T21:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12620154": {
+      "at": "2026-12-28T21:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12620155": {
+      "at": "2026-12-28T21:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12620430": {
+      "at": "2026-12-28T22:57:04Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12620431": {
+      "at": "2026-12-28T22:57:16Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12620432": {
+      "at": "2026-12-28T22:57:01Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12620716": {
+      "at": "2026-12-28T23:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12620717": {
+      "at": "2026-12-28T23:57:01Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12620718": {
+      "at": "2026-12-28T23:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12621020": {
+      "at": "2026-12-29T00:56:37Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12621021": {
+      "at": "2026-12-29T00:56:38Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12621022": {
+      "at": "2026-12-29T00:56:35Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12621300": {
+      "at": "2026-12-29T01:56:49Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12621301": {
+      "at": "2026-12-29T01:56:50Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12621302": {
+      "at": "2026-12-29T01:56:50Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12621578": {
+      "at": "2026-12-29T02:56:39Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12621579": {
+      "at": "2026-12-29T02:56:51Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12621580": {
+      "at": "2026-12-29T02:56:37Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12621851": {
+      "at": "2026-12-29T03:59:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12621852": {
+      "at": "2026-12-29T03:59:30Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12621853": {
+      "at": "2026-12-29T03:59:27Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12622154": {
+      "at": "2026-12-29T04:56:38Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12622155": {
+      "at": "2026-12-29T04:56:38Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12622156": {
+      "at": "2026-12-29T04:56:39Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12622430": {
+      "at": "2026-12-29T05:57:11Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12622431": {
+      "at": "2026-12-29T05:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12622432": {
+      "at": "2026-12-29T05:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12622715": {
+      "at": "2026-12-29T06:56:37Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12622716": {
+      "at": "2026-12-29T06:56:37Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12622717": {
+      "at": "2026-12-29T06:56:37Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12622999": {
+      "at": "2026-12-29T07:57:01Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12623000": {
+      "at": "2026-12-29T07:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12623001": {
+      "at": "2026-12-29T07:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12623306": {
+      "at": "2026-12-29T08:57:09Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12623307": {
+      "at": "2026-12-29T08:56:55Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12623308": {
+      "at": "2026-12-29T08:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12623585": {
+      "at": "2026-12-29T09:56:43Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12623586": {
+      "at": "2026-12-29T09:56:43Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12623587": {
+      "at": "2026-12-29T09:56:58Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12623859": {
+      "at": "2026-12-29T10:56:38Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12623860": {
+      "at": "2026-12-29T10:56:41Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12623861": {
+      "at": "2026-12-29T10:56:24Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12624131": {
+      "at": "2026-12-29T11:56:51Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12624132": {
+      "at": "2026-12-29T11:56:52Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12624133": {
+      "at": "2026-12-29T11:56:52Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12624440": {
+      "at": "2026-12-29T12:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12624441": {
+      "at": "2026-12-29T12:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12624442": {
+      "at": "2026-12-29T12:57:02Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12624714": {
+      "at": "2026-12-29T13:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12624715": {
+      "at": "2026-12-29T13:56:29Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12624716": {
+      "at": "2026-12-29T13:56:42Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12624992": {
+      "at": "2026-12-29T14:56:38Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12624993": {
+      "at": "2026-12-29T14:56:37Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12624994": {
+      "at": "2026-12-29T14:56:52Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12625268": {
+      "at": "2026-12-29T15:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12625269": {
+      "at": "2026-12-29T15:56:55Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12625270": {
+      "at": "2026-12-29T15:56:57Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12625573": {
+      "at": "2026-12-29T16:57:06Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12625574": {
+      "at": "2026-12-29T16:57:04Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12625575": {
+      "at": "2026-12-29T16:57:04Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12625852": {
+      "at": "2026-12-29T17:57:06Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12625853": {
+      "at": "2026-12-29T17:56:52Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12625854": {
+      "at": "2026-12-29T17:56:52Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12626123": {
+      "at": "2026-12-29T18:56:36Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12626124": {
+      "at": "2026-12-29T18:56:38Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12626125": {
+      "at": "2026-12-29T18:56:51Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12626404": {
+      "at": "2026-12-29T19:56:48Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12626405": {
+      "at": "2026-12-29T19:56:49Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12626406": {
+      "at": "2026-12-29T19:56:48Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12626744": {
+      "at": "2026-12-29T20:56:55Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12626745": {
+      "at": "2026-12-29T20:56:55Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12626746": {
+      "at": "2026-12-29T20:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12627027": {
+      "at": "2026-12-29T21:56:41Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12627028": {
+      "at": "2026-12-29T21:56:41Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12627029": {
+      "at": "2026-12-29T21:56:41Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12627310": {
+      "at": "2026-12-29T22:57:04Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12627311": {
+      "at": "2026-12-29T22:57:04Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12627312": {
+      "at": "2026-12-29T22:57:05Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12627593": {
+      "at": "2026-12-29T23:56:50Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12627594": {
+      "at": "2026-12-29T23:56:50Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12627595": {
+      "at": "2026-12-29T23:57:04Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12627902": {
+      "at": "2026-12-30T00:58:22Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12627903": {
+      "at": "2026-12-30T00:57:01Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12627904": {
+      "at": "2026-12-30T00:57:00Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12628176": {
+      "at": "2026-12-30T01:56:50Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12628177": {
+      "at": "2026-12-30T01:56:52Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12628178": {
+      "at": "2026-12-30T01:56:51Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12628456": {
+      "at": "2026-12-30T02:56:38Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12628457": {
+      "at": "2026-12-30T02:56:38Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12628458": {
+      "at": "2026-12-30T02:56:38Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12628730": {
+      "at": "2026-12-30T03:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12628731": {
+      "at": "2026-12-30T03:56:48Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12628732": {
+      "at": "2026-12-30T03:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12629040": {
+      "at": "2026-12-30T04:57:06Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12629041": {
+      "at": "2026-12-30T04:57:19Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12629042": {
+      "at": "2026-12-30T04:57:05Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12629315": {
+      "at": "2026-12-30T05:56:40Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12629316": {
+      "at": "2026-12-30T05:56:41Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12629317": {
+      "at": "2026-12-30T05:56:41Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12629600": {
+      "at": "2026-12-30T06:56:57Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12629601": {
+      "at": "2026-12-30T06:56:58Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12629602": {
+      "at": "2026-12-30T06:56:58Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12629884": {
+      "at": "2026-12-30T07:56:59Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12629885": {
+      "at": "2026-12-30T07:56:44Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12629886": {
+      "at": "2026-12-30T07:56:45Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12630191": {
+      "at": "2026-12-30T08:57:09Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12630192": {
+      "at": "2026-12-30T08:56:55Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12630193": {
+      "at": "2026-12-30T08:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12630464": {
+      "at": "2026-12-30T09:56:43Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12630465": {
+      "at": "2026-12-30T09:56:43Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12630466": {
+      "at": "2026-12-30T09:56:42Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12630743": {
+      "at": "2026-12-30T10:57:02Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12630744": {
+      "at": "2026-12-30T10:57:02Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12630745": {
+      "at": "2026-12-30T10:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12631020": {
+      "at": "2026-12-30T11:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12631021": {
+      "at": "2026-12-30T11:56:53Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12631022": {
+      "at": "2026-12-30T11:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12631337": {
+      "at": "2026-12-30T12:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12631338": {
+      "at": "2026-12-30T12:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12631339": {
+      "at": "2026-12-30T12:57:04Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12631621": {
+      "at": "2026-12-30T13:56:45Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12631622": {
+      "at": "2026-12-30T13:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12631623": {
+      "at": "2026-12-30T13:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12631910": {
+      "at": "2026-12-30T14:57:05Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12631911": {
+      "at": "2026-12-30T14:57:36Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12631912": {
+      "at": "2026-12-30T14:57:07Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12632187": {
+      "at": "2026-12-30T15:57:06Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12632188": {
+      "at": "2026-12-30T15:56:52Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12632189": {
+      "at": "2026-12-30T15:56:51Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12632507": {
+      "at": "2026-12-30T16:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12632508": {
+      "at": "2026-12-30T16:57:11Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12632509": {
+      "at": "2026-12-30T16:56:57Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12632793": {
+      "at": "2026-12-30T17:57:06Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12632794": {
+      "at": "2026-12-30T17:57:07Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12632795": {
+      "at": "2026-12-30T17:57:04Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12633080": {
+      "at": "2026-12-30T18:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12633081": {
+      "at": "2026-12-30T18:57:37Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12633082": {
+      "at": "2026-12-30T18:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12633369": {
+      "at": "2026-12-30T19:57:02Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12633370": {
+      "at": "2026-12-30T19:57:02Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12633371": {
+      "at": "2026-12-30T19:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12633716": {
+      "at": "2026-12-30T20:56:51Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12633717": {
+      "at": "2026-12-30T20:56:50Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12633718": {
+      "at": "2026-12-30T20:56:51Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12634007": {
+      "at": "2026-12-30T21:56:44Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12634008": {
+      "at": "2026-12-30T21:56:44Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12634009": {
+      "at": "2026-12-30T21:56:44Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12634297": {
+      "at": "2026-12-30T22:57:14Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12634298": {
+      "at": "2026-12-30T22:56:59Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12634299": {
+      "at": "2026-12-30T22:57:13Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12634587": {
+      "at": "2026-12-30T23:56:44Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12634588": {
+      "at": "2026-12-30T23:56:45Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12634589": {
+      "at": "2026-12-30T23:56:58Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12634907": {
+      "at": "2026-12-31T00:57:05Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12634908": {
+      "at": "2026-12-31T00:56:37Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12634909": {
+      "at": "2026-12-31T00:56:50Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12635185": {
+      "at": "2026-12-31T01:56:51Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12635186": {
+      "at": "2026-12-31T01:56:36Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12635187": {
+      "at": "2026-12-31T01:56:36Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12635473": {
+      "at": "2026-12-31T02:57:00Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12635474": {
+      "at": "2026-12-31T02:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12635475": {
+      "at": "2026-12-31T02:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12635760": {
+      "at": "2026-12-31T03:57:02Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12635761": {
+      "at": "2026-12-31T03:57:02Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12635762": {
+      "at": "2026-12-31T03:57:02Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12636063": {
+      "at": "2026-12-31T04:56:48Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12636064": {
+      "at": "2026-12-31T04:56:45Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12636065": {
+      "at": "2026-12-31T04:56:46Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12636336": {
+      "at": "2026-12-31T05:57:17Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12636337": {
+      "at": "2026-12-31T05:57:04Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12636338": {
+      "at": "2026-12-31T05:57:07Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12636618": {
+      "at": "2026-12-31T06:56:51Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12636619": {
+      "at": "2026-12-31T06:56:50Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12636620": {
+      "at": "2026-12-31T06:56:50Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12636903": {
+      "at": "2026-12-31T07:56:59Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12636904": {
+      "at": "2026-12-31T07:56:58Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12636905": {
+      "at": "2026-12-31T07:57:13Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12637206": {
+      "at": "2026-12-31T08:56:48Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12637207": {
+      "at": "2026-12-31T08:56:49Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12637208": {
+      "at": "2026-12-31T08:57:02Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12637483": {
+      "at": "2026-12-31T09:57:14Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12637484": {
+      "at": "2026-12-31T09:56:59Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12637485": {
+      "at": "2026-12-31T09:57:00Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12637757": {
+      "at": "2026-12-31T10:56:43Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12637758": {
+      "at": "2026-12-31T10:56:41Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12637759": {
+      "at": "2026-12-31T10:56:43Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12638040": {
+      "at": "2026-12-31T11:56:53Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12638041": {
+      "at": "2026-12-31T11:56:52Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12638042": {
+      "at": "2026-12-31T11:56:52Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12638353": {
+      "at": "2026-12-31T12:57:00Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12638354": {
+      "at": "2026-12-31T12:57:01Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12638355": {
+      "at": "2026-12-31T12:57:01Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12638632": {
+      "at": "2026-12-31T13:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12638633": {
+      "at": "2026-12-31T13:56:48Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12638634": {
+      "at": "2026-12-31T13:56:48Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12638909": {
+      "at": "2026-12-31T14:56:53Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12638910": {
+      "at": "2026-12-31T14:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12638911": {
+      "at": "2026-12-31T14:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12639184": {
+      "at": "2026-12-31T15:56:43Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12639185": {
+      "at": "2026-12-31T15:56:41Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12639186": {
+      "at": "2026-12-31T15:56:40Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12639507": {
+      "at": "2026-12-31T16:56:53Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12639508": {
+      "at": "2026-12-31T16:56:54Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12639509": {
+      "at": "2026-12-31T16:56:53Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12639793": {
+      "at": "2026-12-31T17:56:35Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12639794": {
+      "at": "2026-12-31T17:56:35Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12639795": {
+      "at": "2026-12-31T17:56:36Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12640078": {
+      "at": "2026-12-31T18:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12640079": {
+      "at": "2026-12-31T18:56:47Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12640080": {
+      "at": "2026-12-31T18:57:01Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12640369": {
+      "at": "2026-12-31T19:57:02Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12640370": {
+      "at": "2026-12-31T19:56:48Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12640371": {
+      "at": "2026-12-31T19:57:03Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12640716": {
+      "at": "2026-12-31T20:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12640717": {
+      "at": "2026-12-31T20:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12640718": {
+      "at": "2026-12-31T20:56:56Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12641007": {
+      "at": "2026-12-31T21:56:42Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12641008": {
+      "at": "2026-12-31T21:56:43Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12641009": {
+      "at": "2026-12-31T21:56:55Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12641302": {
+      "at": "2026-12-31T22:56:52Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12641303": {
+      "at": "2026-12-31T22:56:52Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12641304": {
+      "at": "2026-12-31T22:57:07Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12641594": {
+      "at": "2026-12-31T23:56:59Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12641595": {
+      "at": "2026-12-31T23:56:59Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12641596": {
+      "at": "2026-12-31T23:57:00Z",
+      "apps": {
+        "ui": "unhealthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12641795": {
+      "at": "2027-01-01T10:51:04Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12641796": {
+      "at": "2027-01-01T10:50:49Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12641797": {
+      "at": "2027-01-01T10:51:04Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12641914": {
+      "at": "2027-01-01T10:57:22Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12641915": {
+      "at": "2027-01-01T10:57:23Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12641916": {
+      "at": "2027-01-01T10:57:34Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12642208": {
+      "at": "2027-01-01T12:00:24Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12642209": {
+      "at": "2027-01-01T12:00:24Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12642210": {
+      "at": "2027-01-01T12:00:24Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12642526": {
+      "at": "2027-01-01T12:56:48Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12642527": {
+      "at": "2027-01-01T12:56:37Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12642528": {
+      "at": "2027-01-01T12:56:38Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12642810": {
+      "at": "2027-01-01T13:56:11Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12642811": {
+      "at": "2027-01-01T13:56:21Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12642812": {
+      "at": "2027-01-01T13:56:11Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12643097": {
+      "at": "2027-01-01T14:56:14Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12643098": {
+      "at": "2027-01-01T14:56:14Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12643099": {
+      "at": "2027-01-01T14:56:14Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12643389": {
+      "at": "2027-01-01T15:56:20Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12643390": {
+      "at": "2027-01-01T15:56:20Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12643391": {
+      "at": "2027-01-01T15:56:31Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12643708": {
+      "at": "2027-01-01T16:56:33Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12643709": {
+      "at": "2027-01-01T16:56:33Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12643710": {
+      "at": "2027-01-01T16:56:43Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12643999": {
+      "at": "2027-01-01T17:56:13Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12644000": {
+      "at": "2027-01-01T17:56:13Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12644001": {
+      "at": "2027-01-01T17:56:24Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12644289": {
+      "at": "2027-01-01T18:56:25Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12644290": {
+      "at": "2027-01-01T18:56:24Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12644291": {
+      "at": "2027-01-01T18:56:35Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12644579": {
+      "at": "2027-01-01T19:56:31Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12644580": {
+      "at": "2027-01-01T19:56:31Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12644581": {
+      "at": "2027-01-01T19:56:32Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12644925": {
+      "at": "2027-01-01T20:56:49Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12644926": {
+      "at": "2027-01-01T20:56:38Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12644927": {
+      "at": "2027-01-01T20:56:49Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12645217": {
+      "at": "2027-01-01T21:56:23Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12645218": {
+      "at": "2027-01-01T21:56:24Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12645219": {
+      "at": "2027-01-01T21:56:12Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12645503": {
+      "at": "2027-01-01T22:56:18Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12645504": {
+      "at": "2027-01-01T22:56:18Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12645505": {
+      "at": "2027-01-01T22:56:29Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12645795": {
+      "at": "2027-01-01T23:56:20Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12645796": {
+      "at": "2027-01-01T23:56:31Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12645797": {
+      "at": "2027-01-01T23:56:21Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12646117": {
+      "at": "2027-01-02T00:56:34Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12646118": {
+      "at": "2027-01-02T00:56:23Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12646119": {
+      "at": "2027-01-02T00:56:23Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12646408": {
+      "at": "2027-01-02T01:56:31Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12646409": {
+      "at": "2027-01-02T01:56:32Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12646410": {
+      "at": "2027-01-02T01:56:20Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12646692": {
+      "at": "2027-01-02T02:56:30Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12646693": {
+      "at": "2027-01-02T02:56:31Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12646694": {
+      "at": "2027-01-02T02:56:41Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12646973": {
+      "at": "2027-01-02T03:56:58Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12646974": {
+      "at": "2027-01-02T03:56:45Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12646975": {
+      "at": "2027-01-02T03:56:45Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12647287": {
+      "at": "2027-01-02T04:56:22Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12647288": {
+      "at": "2027-01-02T04:56:23Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12647289": {
+      "at": "2027-01-02T04:56:21Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12647567": {
+      "at": "2027-01-02T05:56:10Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12647568": {
+      "at": "2027-01-02T05:56:21Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12647569": {
+      "at": "2027-01-02T05:56:23Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12647848": {
+      "at": "2027-01-02T06:56:21Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12647849": {
+      "at": "2027-01-02T06:56:10Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12647850": {
+      "at": "2027-01-02T06:56:21Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12648125": {
+      "at": "2027-01-02T07:56:41Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12648126": {
+      "at": "2027-01-02T07:56:41Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12648127": {
+      "at": "2027-01-02T07:56:40Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12648438": {
+      "at": "2027-01-02T08:56:21Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12648439": {
+      "at": "2027-01-02T08:56:33Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12648440": {
+      "at": "2027-01-02T08:56:34Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12648722": {
+      "at": "2027-01-02T09:56:23Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12648723": {
+      "at": "2027-01-02T09:56:22Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12648724": {
+      "at": "2027-01-02T09:56:33Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12649026": {
+      "at": "2027-01-02T10:56:31Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12649027": {
+      "at": "2027-01-02T10:56:31Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12649028": {
+      "at": "2027-01-02T10:56:31Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12649310": {
+      "at": "2027-01-02T11:56:33Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12649311": {
+      "at": "2027-01-02T11:56:33Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12649312": {
+      "at": "2027-01-02T11:56:44Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12649626": {
+      "at": "2027-01-02T12:56:38Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12649627": {
+      "at": "2027-01-02T12:56:37Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    },
+    "ServerTasks-12649628": {
+      "at": "2027-01-02T12:56:37Z",
+      "apps": {
+        "ui": "healthy",
+        "fworker": "healthy"
+      }
+    }
+  }
+}
